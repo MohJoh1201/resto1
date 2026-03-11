@@ -1,0 +1,364 @@
+{
+  "common": {
+    "orderNow": "Order Now",
+    "viewMenu": "View Menu",
+    "bookTable": "Book a Table",
+    "learnMore": "Learn More",
+    "addToOrder": "Add to Order",
+    "close": "Close",
+    "loading": "Loading...",
+    "readMore": "Read More"
+  },
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "reservations": "Reservations",
+    "contact": "Contact"
+  },
+  "hero": {
+    "subtitle": "Authentic Greek Cuisine",
+    "title": "Authentic Greek Souvlaki",
+    "titleHighlight": "in Antwerp",
+    "description": "Experience the true taste of Greece at Persefon. Handcrafted souvlaki, fresh Mediterranean ingredients, and warm Greek hospitality in the heart of Belgium.",
+    "rating": "4.4",
+    "reviews": "568 reviews",
+    "scrollDown": "Scroll to explore"
+  },
+  "features": {
+    "subtitle": "Why Choose Us",
+    "title": "The Persefon Experience",
+    "authentic": {
+      "title": "Authentic Recipes",
+      "description": "Traditional Greek recipes passed down through generations, made with love and the finest ingredients from the Mediterranean."
+    },
+    "fresh": {
+      "title": "Fresh Ingredients",
+      "description": "We source the freshest local produce and import specialty items directly from Greece for an authentic taste."
+    },
+    "fast": {
+      "title": "Fast Delivery",
+      "description": "Hot and fresh to your door in 20 minutes. Order online through Takeaway.com or Uber Eats."
+    }
+  },
+  "testimonials": {
+    "subtitle": "What Our Guests Say",
+    "title": "Customer Reviews",
+    "googleReviews": "Google reviews",
+    "leaveReview": "Leave a Review",
+    "feedbackHelps": "Your feedback helps us improve!",
+    "reviews": {
+      "1": {
+        "name": "Thomas V.",
+        "text": "Best gyros I have ever eaten — even better than in Greece itself!",
+        "date": "2 weeks ago"
+      },
+      "2": {
+        "name": "Sarah M.",
+        "text": "The tzatziki was exceptional. Warm atmosphere, friendly staff, great prices.",
+        "date": "1 month ago"
+      },
+      "3": {
+        "name": "Pieter D.",
+        "text": "Lamb skewers and politiko burger were incredible. Generous portions!",
+        "date": "3 weeks ago"
+      },
+      "4": {
+        "name": "Elena K.",
+        "text": "One of our favourite Greek restaurants in Antwerp. Been here three times!",
+        "date": "1 week ago"
+      },
+      "5": {
+        "name": "Marc B.",
+        "text": "Raki shots with the owner after dinner — made it truly special!",
+        "date": "2 months ago"
+      }
+    }
+  },
+  "ordering": {
+    "badge": "Fast Delivery Available",
+    "title": "Order Online",
+    "description": "Ready in {minutes} minutes — Authentic Greek flavors delivered to your door",
+    "delivery": "Delivery",
+    "minOrder": "Min. Order",
+    "freeDelivery": "Free delivery over €25",
+    "freshIngredients": "Fresh ingredients",
+    "ecoPack": "Eco-friendly packaging",
+    "takeaway": {
+      "name": "Takeaway.com",
+      "description": "Most popular in Antwerp",
+      "time": "20-35 min",
+      "min": "€12.00"
+    },
+    "ubereats": {
+      "name": "Uber Eats",
+      "description": "Premium delivery service",
+      "time": "25-40 min",
+      "min": "€15.00"
+    }
+  },
+  "cta": {
+    "title": "Ready for a Greek Feast?",
+    "description": "Book your table now and experience the authentic flavors of Greece in the heart of Antwerp.",
+    "button": "Make a Reservation"
+  },
+  "menu": {
+    "subtitle": "Discover Our Flavors",
+    "title": "Our Menu",
+    "description": "Authentic Greek recipes made with love and the finest Mediterranean ingredients",
+    "addToOrder": "Add to Order",
+    "categories": {
+      "pitas": "Pitas & Wraps",
+      "souvlakia": "Souvlakia",
+      "mezze": "Mezze & Starters",
+      "salads": "Salads",
+      "drinks": "Drinks",
+      "desserts": "Desserts"
+    },
+    "orderBanner": {
+      "title": "Order for Delivery or Takeaway",
+      "description": "Can't dine in? Order your favorite Greek dishes for delivery through Takeaway.com or pick up at our location on Groenplaats 30.",
+      "orderTakeaway": "Order on Takeaway.com",
+      "callToOrder": "Call to Order"
+    },
+    "items": {
+      "gyroPorkPita": {
+        "name": "Gyro Pork Pita",
+        "description": "Tender slow-roasted pork gyro with tzatziki, tomatoes, onions & fries wrapped in warm pita"
+      },
+      "chickenGyroPita": {
+        "name": "Chicken Gyro Pita",
+        "description": "Juicy marinated chicken gyro with fresh vegetables, tzatziki & crispy fries in pita"
+      },
+      "lambPita": {
+        "name": "Lamb Pita",
+        "description": "Succulent grilled lamb with herbs, tomatoes, red onion & yogurt sauce in fluffy pita"
+      },
+      "politikoBurger": {
+        "name": "Politiko Burger",
+        "description": "Greek-style burger with feta, caramelized onions, sun-dried tomatoes & special sauce"
+      },
+      "porkSouvlaki": {
+        "name": "Pork Souvlaki",
+        "description": "Classic Greek skewers of marinated pork, grilled to perfection. Served with pita & tzatziki"
+      },
+      "lambSkewers": {
+        "name": "Lamb Skewers",
+        "description": "Premium lamb cubes seasoned with oregano & lemon, chargrilled on skewers"
+      },
+      "chickenSouvlaki": {
+        "name": "Chicken Souvlaki",
+        "description": "Tender chicken breast pieces marinated in herbs & olive oil, served with lemon potatoes"
+      },
+      "tzatziki": {
+        "name": "Tzatziki",
+        "description": "Creamy Greek yogurt dip with cucumber, garlic, olive oil & fresh dill"
+      },
+      "mixedGrillPlatter": {
+        "name": "Mixed Grill Platter",
+        "description": "Selection of grilled meats: pork, chicken & lamb with pita bread & dips"
+      },
+      "grilledVegetables": {
+        "name": "Grilled Vegetables & Feta",
+        "description": "Seasonal vegetables grilled with olive oil, topped with crumbled feta & oregano"
+      },
+      "taramosalata": {
+        "name": "Taramosalata",
+        "description": "Traditional fish roe dip blended with lemon juice, olive oil & bread"
+      },
+      "greekSalad": {
+        "name": "Greek Salad",
+        "description": "Tomatoes, cucumber, red onion, olives, green pepper & feta with olive oil dressing"
+      },
+      "sideSalad": {
+        "name": "Side Salad",
+        "description": "Fresh mixed greens with cherry tomatoes, cucumber & house vinaigrette"
+      },
+      "retsina": {
+        "name": "Retsina",
+        "description": "Traditional Greek white wine with distinctive pine resin flavor"
+      },
+      "ouzo": {
+        "name": "Ouzo",
+        "description": "Classic Greek anise-flavored aperitif, served with ice"
+      },
+      "freddoCappuccino": {
+        "name": "Freddo Cappuccino",
+        "description": "Greek-style iced cappuccino with rich espresso & creamy foam"
+      },
+      "beer": {
+        "name": "Beer",
+        "description": "Selection of Greek & Belgian beers (Mythos, Fix, Stella)"
+      },
+      "tea": {
+        "name": "Tea",
+        "description": "Mountain tea (Tsai tou vounou) or classic black tea with honey"
+      },
+      "karidopita": {
+        "name": "Karidopita",
+        "description": "Traditional Greek walnut cake soaked in sweet syrup, served with vanilla ice cream"
+      }
+    }
+  },
+  "gallery": {
+    "subtitle": "Visual Journey",
+    "title": "Our Gallery",
+    "description": "Take a visual journey through our restaurant, authentic dishes, and memorable moments",
+    "filters": {
+      "all": "All",
+      "food": "Food",
+      "restaurant": "Restaurant",
+      "events": "Events"
+    },
+    "captions": {
+      "gyroPita": "Authentic Gyro Pita",
+      "souvlaki": "Chargrilled Souvlaki",
+      "interior": "Our Cozy Interior",
+      "mixedGrill": "Mixed Grill Platter",
+      "tableSetting": "Elegant Table Setting",
+      "greekSalad": "Fresh Greek Salad",
+      "privateEvents": "Private Events",
+      "mediterraneanFeast": "Mediterranean Feast",
+      "terrace": "Outdoor Terrace",
+      "grilledFish": "Fresh Grilled Fish",
+      "celebrations": "Birthday Celebrations",
+      "tzatziki": "Homemade Tzatziki",
+      "bar": "Our Bar Area",
+      "wedding": "Wedding Receptions",
+      "chickenSkewers": "Chicken Souvlaki Skewers"
+    },
+    "stats": {
+      "since": "Serving Since",
+      "customers": "Happy Customers",
+      "dishes": "Menu Items",
+      "rating": "Google Rating"
+    },
+    "lightbox": {
+      "previous": "Previous",
+      "next": "Next",
+      "close": "Close"
+    }
+  },
+  "reservations": {
+    "subtitle": "Reserve Your Table",
+    "title": "Book a Table",
+    "description": "Join us for an authentic Greek dining experience. Reserve your table and let us take care of the rest.",
+    "form": {
+      "title": "Make a Reservation",
+      "subtitle": "Fill in your details below",
+      "name": "Full Name",
+      "namePlaceholder": "Your name",
+      "email": "Email Address",
+      "emailPlaceholder": "your@email.com",
+      "phone": "Phone Number",
+      "phonePlaceholder": "+32 xxx xx xx xx",
+      "date": "Date",
+      "time": "Time",
+      "timePlaceholder": "Select time",
+      "guests": "Number of Guests",
+      "guestsPlaceholder": "Select guests",
+      "guest": "guest",
+      "guestsLabel": "guests",
+      "specialRequests": "Special Requests",
+      "specialRequestsPlaceholder": "Any dietary requirements, allergies, or special occasions?",
+      "submit": "Confirm Reservation",
+      "submitting": "Booking...",
+      "confirmationNote": "We'll send a confirmation email with your reservation details.",
+      "errors": {
+        "nameMin": "Name must be at least 2 characters",
+        "emailInvalid": "Please enter a valid email address",
+        "phoneInvalid": "Please enter a valid phone number",
+        "dateRequired": "Please select a date",
+        "timeRequired": "Please select a time",
+        "guestsRequired": "Please select number of guests",
+        "failed": "Failed to make reservation. Please try again."
+      }
+    },
+    "hours": {
+      "title": "Opening Hours",
+      "weekdays": "Monday – Friday",
+      "weekends": "Saturday – Sunday",
+      "note": "Walk-ins welcome! Reservations recommended for groups of 6+."
+    },
+    "location": {
+      "title": "Find Us",
+      "getDirections": "Get Directions"
+    },
+    "contact": {
+      "title": "Questions?",
+      "description": "Call us directly for immediate assistance or large group bookings."
+    },
+    "success": {
+      "title": "Reservation Confirmed!",
+      "message": "Thank you for your reservation. We've sent a confirmation email with all the details.",
+      "newReservation": "Make Another Reservation"
+    }
+  },
+  "contact": {
+    "subtitle": "Get in Touch",
+    "title": "Contact & Location",
+    "description": "Visit us in the heart of Antwerp or reach out for any questions. We'd love to hear from you!",
+    "info": {
+      "address": {
+        "title": "Address",
+        "link": "Get Directions"
+      },
+      "phone": {
+        "title": "Phone",
+        "subtitle": "Call us to order or reserve",
+        "link": "Call Now"
+      },
+      "hours": {
+        "title": "Opening Hours",
+        "content": "Mon–Sun: 11:00–22:00+",
+        "subtitle": "Extended hours on weekends"
+      },
+      "transport": {
+        "title": "Getting Here",
+        "content": "Nearest Metro: Groenplaats",
+        "subtitle": "Tram lines 3, 5, 9, 15",
+        "link": "Plan Journey"
+      }
+    },
+    "followUs": "Follow Us",
+    "orderOnline": {
+      "title": "Order Online",
+      "description": "Get your favorite Greek dishes delivered fresh to your door"
+    },
+    "reserve": {
+      "title": "Prefer to Dine In?",
+      "description": "Book a table and experience our warm Greek hospitality",
+      "button": "Make a Reservation"
+    }
+  },
+  "cart": {
+    "title": "Your Order",
+    "items": "items",
+    "item": "item",
+    "empty": {
+      "title": "Your cart is empty",
+      "description": "Add some delicious Greek food!",
+      "browseMenu": "Browse Menu"
+    },
+    "clearAll": "Clear all items",
+    "subtotal": "Subtotal",
+    "orderTakeaway": "Order on Takeaway.com",
+    "orderUber": "Order on Uber Eats",
+    "completeOrder": "Complete your order on the delivery platform"
+  },
+  "footer": {
+    "description": "Authentic Greek souvlaki and Mediterranean cuisine in the heart of Antwerp. Experience the true taste of Greece.",
+    "quickLinks": "Quick Links",
+    "visitUs": "Visit Us",
+    "hours": "Hours",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved.",
+    "madeWith": "Made with"
+  },
+  "language": {
+    "select": "Language",
+    "en": "English",
+    "fr": "French",
+    "nl": "Dutch"
+  }
+}

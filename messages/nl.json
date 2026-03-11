@@ -1,0 +1,364 @@
+{
+  "common": {
+    "orderNow": "Bestel Nu",
+    "viewMenu": "Bekijk Menu",
+    "bookTable": "Reserveer een Tafel",
+    "learnMore": "Meer Info",
+    "addToOrder": "Toevoegen aan Bestelling",
+    "close": "Sluiten",
+    "loading": "Laden...",
+    "readMore": "Lees Meer"
+  },
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "gallery": "Galerij",
+    "reservations": "Reserveringen",
+    "contact": "Contact"
+  },
+  "hero": {
+    "subtitle": "Authentieke Griekse Keuken",
+    "title": "Authentieke Griekse Souvlaki",
+    "titleHighlight": "in Antwerpen",
+    "description": "Ervaar de echte smaak van Griekenland bij Persefon. Ambachtelijke souvlaki, verse mediterrane ingrediënten en warme Griekse gastvrijheid in het hart van België.",
+    "rating": "4,4",
+    "reviews": "568 beoordelingen",
+    "scrollDown": "Scroll om te ontdekken"
+  },
+  "features": {
+    "subtitle": "Waarom Voor Ons Kiezen",
+    "title": "De Persefon Ervaring",
+    "authentic": {
+      "title": "Authentieke Recepten",
+      "description": "Traditionele Griekse recepten doorgegeven van generatie op generatie, gemaakt met liefde en de beste mediterrane ingrediënten."
+    },
+    "fresh": {
+      "title": "Verse Ingrediënten",
+      "description": "Wij selecteren de verste lokale producten en importeren specialiteiten rechtstreeks uit Griekenland voor een authentieke smaak."
+    },
+    "fast": {
+      "title": "Snelle Bezorging",
+      "description": "Warm en vers aan uw deur in 20 minuten. Bestel online via Takeaway.com of Uber Eats."
+    }
+  },
+  "testimonials": {
+    "subtitle": "Wat Onze Gasten Zeggen",
+    "title": "Klantbeoordelingen",
+    "googleReviews": "Google beoordelingen",
+    "leaveReview": "Schrijf een Beoordeling",
+    "feedbackHelps": "Uw feedback helpt ons verbeteren!",
+    "reviews": {
+      "1": {
+        "name": "Thomas V.",
+        "text": "Beste gyros die ik ooit heb gegeten — zelfs beter dan in Griekenland zelf!",
+        "date": "2 weken geleden"
+      },
+      "2": {
+        "name": "Sarah M.",
+        "text": "De tzatziki was uitzonderlijk. Warme sfeer, vriendelijk personeel, goede prijzen.",
+        "date": "1 maand geleden"
+      },
+      "3": {
+        "name": "Pieter D.",
+        "text": "Lamsspiesjes en politiko burger waren ongelooflijk. Royale porties!",
+        "date": "3 weken geleden"
+      },
+      "4": {
+        "name": "Elena K.",
+        "text": "Een van onze favoriete Griekse restaurants in Antwerpen. Al drie keer geweest!",
+        "date": "1 week geleden"
+      },
+      "5": {
+        "name": "Marc B.",
+        "text": "Raki shots met de eigenaar na het diner — maakte het echt speciaal!",
+        "date": "2 maanden geleden"
+      }
+    }
+  },
+  "ordering": {
+    "badge": "Snelle Bezorging Beschikbaar",
+    "title": "Online Bestellen",
+    "description": "Klaar in {minutes} minuten — Authentieke Griekse smaken aan uw deur bezorgd",
+    "delivery": "Bezorging",
+    "minOrder": "Min. Bestelling",
+    "freeDelivery": "Gratis bezorging vanaf €25",
+    "freshIngredients": "Verse ingrediënten",
+    "ecoPack": "Milieuvriendelijke verpakking",
+    "takeaway": {
+      "name": "Takeaway.com",
+      "description": "Populairst in Antwerpen",
+      "time": "20-35 min",
+      "min": "€12,00"
+    },
+    "ubereats": {
+      "name": "Uber Eats",
+      "description": "Premium bezorgservice",
+      "time": "25-40 min",
+      "min": "€15,00"
+    }
+  },
+  "cta": {
+    "title": "Klaar voor een Grieks Feestmaal?",
+    "description": "Reserveer nu uw tafel en ervaar de authentieke smaken van Griekenland in het hart van Antwerpen.",
+    "button": "Reserveren"
+  },
+  "menu": {
+    "subtitle": "Ontdek Onze Smaken",
+    "title": "Ons Menu",
+    "description": "Authentieke Griekse recepten gemaakt met liefde en de beste mediterrane ingrediënten",
+    "addToOrder": "Toevoegen aan Bestelling",
+    "categories": {
+      "pitas": "Pita's & Wraps",
+      "souvlakia": "Souvlakia",
+      "mezze": "Mezze & Voorgerechten",
+      "salads": "Salades",
+      "drinks": "Dranken",
+      "desserts": "Desserts"
+    },
+    "orderBanner": {
+      "title": "Bestellen voor Bezorging of Afhalen",
+      "description": "Geen zin om te dineren? Bestel uw favoriete Griekse gerechten voor bezorging via Takeaway.com of haal ze op bij onze locatie op Groenplaats 30.",
+      "orderTakeaway": "Bestellen op Takeaway.com",
+      "callToOrder": "Bellen om te Bestellen"
+    },
+    "items": {
+      "gyroPorkPita": {
+        "name": "Gyros Varken Pita",
+        "description": "Malse langzaam geroosterde varkensgyros met tzatziki, tomaten, uien en friet in warme pita"
+      },
+      "chickenGyroPita": {
+        "name": "Gyros Kip Pita",
+        "description": "Sappige gemarineerde kipgyros met verse groenten, tzatziki en knapperige friet in pita"
+      },
+      "lambPita": {
+        "name": "Lams Pita",
+        "description": "Sappig gegrild lamsvlees met kruiden, tomaten, rode ui en yoghurtsaus in zachte pita"
+      },
+      "politikoBurger": {
+        "name": "Politiko Burger",
+        "description": "Burger op z'n Grieks met feta, gekarameliseerde uien, zongedroogde tomaten en speciale saus"
+      },
+      "porkSouvlaki": {
+        "name": "Varkens Souvlaki",
+        "description": "Klassieke Griekse spiesjes van gemarineerd varkensvlees, perfect gegrild. Geserveerd met pita en tzatziki"
+      },
+      "lambSkewers": {
+        "name": "Lamsspiesjes",
+        "description": "Premium lamsblokjes gekruid met oregano en citroen, gegrild op spiesjes"
+      },
+      "chickenSouvlaki": {
+        "name": "Kip Souvlaki",
+        "description": "Malse kipfilet stukjes gemarineerd in kruiden en olijfolie, geserveerd met citroen aardappelen"
+      },
+      "tzatziki": {
+        "name": "Tzatziki",
+        "description": "Romige Griekse yoghurtdip met komkommer, knoflook, olijfolie en verse dille"
+      },
+      "mixedGrillPlatter": {
+        "name": "Gemengde Grill Schotel",
+        "description": "Selectie van gegrild vlees: varken, kip en lam met pitabrood en dips"
+      },
+      "grilledVegetables": {
+        "name": "Gegrilde Groenten & Feta",
+        "description": "Seizoensgroenten gegrild met olijfolie, gegarneerd met verkruimelde feta en oregano"
+      },
+      "taramosalata": {
+        "name": "Taramosalata",
+        "description": "Traditionele viskuitmousse gemengd met citroensap, olijfolie en brood"
+      },
+      "greekSalad": {
+        "name": "Griekse Salade",
+        "description": "Tomaten, komkommer, rode ui, olijven, groene paprika en feta met olijfolie dressing"
+      },
+      "sideSalad": {
+        "name": "Bijgerecht Salade",
+        "description": "Verse gemengde groenten met kerstomaatjes, komkommer en huisvinaigrette"
+      },
+      "retsina": {
+        "name": "Retsina",
+        "description": "Traditionele Griekse witte wijn met kenmerkende dennenhars smaak"
+      },
+      "ouzo": {
+        "name": "Ouzo",
+        "description": "Klassiek Grieks anijsapertief, geserveerd met ijs"
+      },
+      "freddoCappuccino": {
+        "name": "Freddo Cappuccino",
+        "description": "Griekse ijscappuccino met rijke espresso en romig schuim"
+      },
+      "beer": {
+        "name": "Bier",
+        "description": "Selectie van Griekse en Belgische bieren (Mythos, Fix, Stella)"
+      },
+      "tea": {
+        "name": "Thee",
+        "description": "Bergthee (Tsai tou vounou) of klassieke zwarte thee met honing"
+      },
+      "karidopita": {
+        "name": "Karidopita",
+        "description": "Traditionele Griekse walnotencake gedrenkt in zoete siroop, geserveerd met vanille-ijs"
+      }
+    }
+  },
+  "gallery": {
+    "subtitle": "Visuele Reis",
+    "title": "Onze Galerij",
+    "description": "Een visuele reis door ons restaurant, authentieke gerechten en gedenkwaardige momenten",
+    "filters": {
+      "all": "Alles",
+      "food": "Eten",
+      "restaurant": "Restaurant",
+      "events": "Evenementen"
+    },
+    "captions": {
+      "gyroPita": "Authentieke Gyros Pita",
+      "souvlaki": "Gegrilde Souvlaki",
+      "interior": "Ons Gezellige Interieur",
+      "mixedGrill": "Gemengde Grill Schotel",
+      "tableSetting": "Elegante Tafelsetting",
+      "greekSalad": "Verse Griekse Salade",
+      "privateEvents": "Privé Evenementen",
+      "mediterraneanFeast": "Mediterraan Feestmaal",
+      "terrace": "Buitenterras",
+      "grilledFish": "Verse Gegrilde Vis",
+      "celebrations": "Verjaardagsvieringen",
+      "tzatziki": "Huisgemaakte Tzatziki",
+      "bar": "Onze Bar",
+      "wedding": "Bruiloftsrecepties",
+      "chickenSkewers": "Kip Souvlaki Spiesjes"
+    },
+    "stats": {
+      "since": "Sinds",
+      "customers": "Tevreden Klanten",
+      "dishes": "Menu Items",
+      "rating": "Google Beoordeling"
+    },
+    "lightbox": {
+      "previous": "Vorige",
+      "next": "Volgende",
+      "close": "Sluiten"
+    }
+  },
+  "reservations": {
+    "subtitle": "Reserveer Uw Tafel",
+    "title": "Tafel Reserveren",
+    "description": "Sluit u bij ons aan voor een authentieke Griekse eetervaring. Reserveer uw tafel en wij zorgen voor de rest.",
+    "form": {
+      "title": "Maak een Reservering",
+      "subtitle": "Vul hieronder uw gegevens in",
+      "name": "Volledige Naam",
+      "namePlaceholder": "Uw naam",
+      "email": "E-mailadres",
+      "emailPlaceholder": "uw@email.com",
+      "phone": "Telefoonnummer",
+      "phonePlaceholder": "+32 xxx xx xx xx",
+      "date": "Datum",
+      "time": "Tijd",
+      "timePlaceholder": "Selecteer tijd",
+      "guests": "Aantal Gasten",
+      "guestsPlaceholder": "Selecteer aantal",
+      "guest": "gast",
+      "guestsLabel": "gasten",
+      "specialRequests": "Speciale Verzoeken",
+      "specialRequestsPlaceholder": "Dieetwensen, allergieën of speciale gelegenheden?",
+      "submit": "Reservering Bevestigen",
+      "submitting": "Bezig met reserveren...",
+      "confirmationNote": "We sturen u een bevestigingsmail met de details van uw reservering.",
+      "errors": {
+        "nameMin": "Naam moet minimaal 2 tekens bevatten",
+        "emailInvalid": "Voer een geldig e-mailadres in",
+        "phoneInvalid": "Voer een geldig telefoonnummer in",
+        "dateRequired": "Selecteer een datum",
+        "timeRequired": "Selecteer een tijd",
+        "guestsRequired": "Selecteer het aantal gasten",
+        "failed": "Reservering mislukt. Probeer het opnieuw."
+      }
+    },
+    "hours": {
+      "title": "Openingstijden",
+      "weekdays": "Maandag – Vrijdag",
+      "weekends": "Zaterdag – Zondag",
+      "note": "Walk-ins welkom! Reserveren aanbevolen voor groepen van 6+."
+    },
+    "location": {
+      "title": "Vind Ons",
+      "getDirections": "Routebeschrijving"
+    },
+    "contact": {
+      "title": "Vragen?",
+      "description": "Bel ons direct voor directe hulp of reserveringen voor grote groepen."
+    },
+    "success": {
+      "title": "Reservering Bevestigd!",
+      "message": "Bedankt voor uw reservering. We hebben een bevestigingsmail gestuurd met alle details.",
+      "newReservation": "Nieuwe Reservering Maken"
+    }
+  },
+  "contact": {
+    "subtitle": "Neem Contact Op",
+    "title": "Contact & Locatie",
+    "description": "Bezoek ons in het hart van Antwerpen of neem contact met ons op voor vragen. We horen graag van u!",
+    "info": {
+      "address": {
+        "title": "Adres",
+        "link": "Routebeschrijving"
+      },
+      "phone": {
+        "title": "Telefoon",
+        "subtitle": "Bel ons om te bestellen of reserveren",
+        "link": "Bel Nu"
+      },
+      "hours": {
+        "title": "Openingstijden",
+        "content": "Ma–Zo: 11:00–22:00+",
+        "subtitle": "Verlengde uren in het weekend"
+      },
+      "transport": {
+        "title": "Hoe te Bereiken",
+        "content": "Dichtstbijzijnde metro: Groenplaats",
+        "subtitle": "Tramlijnen 3, 5, 9, 15",
+        "link": "Plan Reis"
+      }
+    },
+    "followUs": "Volg Ons",
+    "orderOnline": {
+      "title": "Online Bestellen",
+      "description": "Laat uw favoriete Griekse gerechten vers aan huis bezorgen"
+    },
+    "reserve": {
+      "title": "Liever Ter Plaatse Dineren?",
+      "description": "Reserveer een tafel en ervaar onze warme Griekse gastvrijheid",
+      "button": "Reserveren"
+    }
+  },
+  "cart": {
+    "title": "Uw Bestelling",
+    "items": "artikelen",
+    "item": "artikel",
+    "empty": {
+      "title": "Uw winkelwagen is leeg",
+      "description": "Voeg heerlijk Grieks eten toe!",
+      "browseMenu": "Bekijk Menu"
+    },
+    "clearAll": "Alles verwijderen",
+    "subtotal": "Subtotaal",
+    "orderTakeaway": "Bestellen op Takeaway.com",
+    "orderUber": "Bestellen op Uber Eats",
+    "completeOrder": "Voltooi uw bestelling op het bezorgplatform"
+  },
+  "footer": {
+    "description": "Authentieke Griekse souvlaki en mediterrane keuken in het hart van Antwerpen. Ervaar de echte smaak van Griekenland.",
+    "quickLinks": "Snelle Links",
+    "visitUs": "Bezoek Ons",
+    "hours": "Openingstijden",
+    "followUs": "Volg Ons",
+    "rights": "Alle rechten voorbehouden.",
+    "madeWith": "Gemaakt met"
+  },
+  "language": {
+    "select": "Taal",
+    "en": "Engels",
+    "fr": "Frans",
+    "nl": "Nederlands"
+  }
+}

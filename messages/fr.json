@@ -1,0 +1,364 @@
+{
+  "common": {
+    "orderNow": "Commander",
+    "viewMenu": "Voir le Menu",
+    "bookTable": "Réserver une Table",
+    "learnMore": "En Savoir Plus",
+    "addToOrder": "Ajouter à la Commande",
+    "close": "Fermer",
+    "loading": "Chargement...",
+    "readMore": "Lire la Suite"
+  },
+  "nav": {
+    "home": "Accueil",
+    "menu": "Menu",
+    "gallery": "Galerie",
+    "reservations": "Réservations",
+    "contact": "Contact"
+  },
+  "hero": {
+    "subtitle": "Cuisine Grecque Authentique",
+    "title": "Souvlaki Grec Authentique",
+    "titleHighlight": "à Anvers",
+    "description": "Découvrez le vrai goût de la Grèce chez Persefon. Souvlaki artisanal, ingrédients méditerranéens frais et hospitalité grecque chaleureuse au cœur de la Belgique.",
+    "rating": "4,4",
+    "reviews": "568 avis",
+    "scrollDown": "Défiler pour explorer"
+  },
+  "features": {
+    "subtitle": "Pourquoi Nous Choisir",
+    "title": "L'Expérience Persefon",
+    "authentic": {
+      "title": "Recettes Authentiques",
+      "description": "Recettes grecques traditionnelles transmises de génération en génération, préparées avec amour et les meilleurs ingrédients méditerranéens."
+    },
+    "fresh": {
+      "title": "Ingrédients Frais",
+      "description": "Nous sélectionnons les produits locaux les plus frais et importons des spécialités directement de Grèce pour un goût authentique."
+    },
+    "fast": {
+      "title": "Livraison Rapide",
+      "description": "Chaud et frais à votre porte en 20 minutes. Commandez en ligne via Takeaway.com ou Uber Eats."
+    }
+  },
+  "testimonials": {
+    "subtitle": "Ce Que Disent Nos Clients",
+    "title": "Avis Clients",
+    "googleReviews": "avis Google",
+    "leaveReview": "Laisser un Avis",
+    "feedbackHelps": "Vos retours nous aident à nous améliorer !",
+    "reviews": {
+      "1": {
+        "name": "Thomas V.",
+        "text": "Les meilleurs gyros que j'ai jamais mangés — encore mieux qu'en Grèce !",
+        "date": "Il y a 2 semaines"
+      },
+      "2": {
+        "name": "Sarah M.",
+        "text": "Le tzatziki était exceptionnel. Ambiance chaleureuse, personnel sympathique, bons prix.",
+        "date": "Il y a 1 mois"
+      },
+      "3": {
+        "name": "Pieter D.",
+        "text": "Les brochettes d'agneau et le burger politiko étaient incroyables. Portions généreuses !",
+        "date": "Il y a 3 semaines"
+      },
+      "4": {
+        "name": "Elena K.",
+        "text": "Un de nos restaurants grecs préférés à Anvers. Nous y sommes déjà venus trois fois !",
+        "date": "Il y a 1 semaine"
+      },
+      "5": {
+        "name": "Marc B.",
+        "text": "Shots de raki avec le propriétaire après le dîner — un moment vraiment spécial !",
+        "date": "Il y a 2 mois"
+      }
+    }
+  },
+  "ordering": {
+    "badge": "Livraison Rapide Disponible",
+    "title": "Commander en Ligne",
+    "description": "Prêt en {minutes} minutes — Saveurs grecques authentiques livrées chez vous",
+    "delivery": "Livraison",
+    "minOrder": "Commande min.",
+    "freeDelivery": "Livraison gratuite dès 25€",
+    "freshIngredients": "Ingrédients frais",
+    "ecoPack": "Emballage écologique",
+    "takeaway": {
+      "name": "Takeaway.com",
+      "description": "Plus populaire à Anvers",
+      "time": "20-35 min",
+      "min": "12,00€"
+    },
+    "ubereats": {
+      "name": "Uber Eats",
+      "description": "Service de livraison premium",
+      "time": "25-40 min",
+      "min": "15,00€"
+    }
+  },
+  "cta": {
+    "title": "Prêt pour un Festin Grec ?",
+    "description": "Réservez votre table maintenant et découvrez les saveurs authentiques de la Grèce au cœur d'Anvers.",
+    "button": "Faire une Réservation"
+  },
+  "menu": {
+    "subtitle": "Découvrez Nos Saveurs",
+    "title": "Notre Menu",
+    "description": "Recettes grecques authentiques préparées avec amour et les meilleurs ingrédients méditerranéens",
+    "addToOrder": "Ajouter à la Commande",
+    "categories": {
+      "pitas": "Pitas & Wraps",
+      "souvlakia": "Souvlakia",
+      "mezze": "Mezze & Entrées",
+      "salads": "Salades",
+      "drinks": "Boissons",
+      "desserts": "Desserts"
+    },
+    "orderBanner": {
+      "title": "Commander pour Livraison ou À Emporter",
+      "description": "Pas envie de dîner sur place ? Commandez vos plats grecs préférés en livraison via Takeaway.com ou récupérez-les à notre adresse Groenplaats 30.",
+      "orderTakeaway": "Commander sur Takeaway.com",
+      "callToOrder": "Appeler pour Commander"
+    },
+    "items": {
+      "gyroPorkPita": {
+        "name": "Pita Gyros Porc",
+        "description": "Gyros de porc tendre rôti lentement avec tzatziki, tomates, oignons et frites dans un pita chaud"
+      },
+      "chickenGyroPita": {
+        "name": "Pita Gyros Poulet",
+        "description": "Gyros de poulet mariné juteux avec légumes frais, tzatziki et frites croustillantes en pita"
+      },
+      "lambPita": {
+        "name": "Pita Agneau",
+        "description": "Agneau grillé succulent aux herbes, tomates, oignon rouge et sauce au yaourt en pita moelleux"
+      },
+      "politikoBurger": {
+        "name": "Burger Politiko",
+        "description": "Burger style grec avec feta, oignons caramélisés, tomates séchées et sauce spéciale"
+      },
+      "porkSouvlaki": {
+        "name": "Souvlaki Porc",
+        "description": "Brochettes grecques classiques de porc mariné, grillées à la perfection. Servies avec pita et tzatziki"
+      },
+      "lambSkewers": {
+        "name": "Brochettes d'Agneau",
+        "description": "Cubes d'agneau premium assaisonnés à l'origan et au citron, grillés sur brochettes"
+      },
+      "chickenSouvlaki": {
+        "name": "Souvlaki Poulet",
+        "description": "Morceaux de blanc de poulet tendres marinés aux herbes et huile d'olive, servis avec pommes de terre au citron"
+      },
+      "tzatziki": {
+        "name": "Tzatziki",
+        "description": "Sauce crémeuse au yaourt grec avec concombre, ail, huile d'olive et aneth frais"
+      },
+      "mixedGrillPlatter": {
+        "name": "Plateau Grillade Mixte",
+        "description": "Sélection de viandes grillées : porc, poulet et agneau avec pain pita et sauces"
+      },
+      "grilledVegetables": {
+        "name": "Légumes Grillés & Feta",
+        "description": "Légumes de saison grillés à l'huile d'olive, garnis de feta émiettée et d'origan"
+      },
+      "taramosalata": {
+        "name": "Taramosalata",
+        "description": "Tartinade traditionnelle d'œufs de poisson mélangée au jus de citron, huile d'olive et pain"
+      },
+      "greekSalad": {
+        "name": "Salade Grecque",
+        "description": "Tomates, concombre, oignon rouge, olives, poivron vert et feta avec vinaigrette à l'huile d'olive"
+      },
+      "sideSalad": {
+        "name": "Salade d'Accompagnement",
+        "description": "Mélange de verdures fraîches avec tomates cerises, concombre et vinaigrette maison"
+      },
+      "retsina": {
+        "name": "Retsina",
+        "description": "Vin blanc grec traditionnel au goût distinctif de résine de pin"
+      },
+      "ouzo": {
+        "name": "Ouzo",
+        "description": "Apéritif grec classique à l'anis, servi avec glace"
+      },
+      "freddoCappuccino": {
+        "name": "Freddo Cappuccino",
+        "description": "Cappuccino glacé style grec avec espresso riche et mousse crémeuse"
+      },
+      "beer": {
+        "name": "Bière",
+        "description": "Sélection de bières grecques et belges (Mythos, Fix, Stella)"
+      },
+      "tea": {
+        "name": "Thé",
+        "description": "Thé de montagne (Tsai tou vounou) ou thé noir classique au miel"
+      },
+      "karidopita": {
+        "name": "Karidopita",
+        "description": "Gâteau grec traditionnel aux noix imbibé de sirop sucré, servi avec glace vanille"
+      }
+    }
+  },
+  "gallery": {
+    "subtitle": "Voyage Visuel",
+    "title": "Notre Galerie",
+    "description": "Un voyage visuel à travers notre restaurant, nos plats authentiques et nos moments mémorables",
+    "filters": {
+      "all": "Tout",
+      "food": "Cuisine",
+      "restaurant": "Restaurant",
+      "events": "Événements"
+    },
+    "captions": {
+      "gyroPita": "Pita Gyros Authentique",
+      "souvlaki": "Souvlaki Grillé",
+      "interior": "Notre Intérieur Cosy",
+      "mixedGrill": "Plateau Grillade Mixte",
+      "tableSetting": "Décoration Élégante",
+      "greekSalad": "Salade Grecque Fraîche",
+      "privateEvents": "Événements Privés",
+      "mediterraneanFeast": "Festin Méditerranéen",
+      "terrace": "Terrasse Extérieure",
+      "grilledFish": "Poisson Grillé Frais",
+      "celebrations": "Anniversaires",
+      "tzatziki": "Tzatziki Maison",
+      "bar": "Notre Espace Bar",
+      "wedding": "Réceptions de Mariage",
+      "chickenSkewers": "Brochettes de Poulet Souvlaki"
+    },
+    "stats": {
+      "since": "Depuis",
+      "customers": "Clients Satisfaits",
+      "dishes": "Plats au Menu",
+      "rating": "Note Google"
+    },
+    "lightbox": {
+      "previous": "Précédent",
+      "next": "Suivant",
+      "close": "Fermer"
+    }
+  },
+  "reservations": {
+    "subtitle": "Réservez Votre Table",
+    "title": "Réserver une Table",
+    "description": "Rejoignez-nous pour une expérience culinaire grecque authentique. Réservez votre table et nous nous occupons du reste.",
+    "form": {
+      "title": "Faire une Réservation",
+      "subtitle": "Remplissez vos coordonnées ci-dessous",
+      "name": "Nom Complet",
+      "namePlaceholder": "Votre nom",
+      "email": "Adresse Email",
+      "emailPlaceholder": "votre@email.com",
+      "phone": "Numéro de Téléphone",
+      "phonePlaceholder": "+32 xxx xx xx xx",
+      "date": "Date",
+      "time": "Heure",
+      "timePlaceholder": "Sélectionner l'heure",
+      "guests": "Nombre de Convives",
+      "guestsPlaceholder": "Sélectionner le nombre",
+      "guest": "convive",
+      "guestsLabel": "convives",
+      "specialRequests": "Demandes Spéciales",
+      "specialRequestsPlaceholder": "Régimes alimentaires, allergies ou occasions spéciales ?",
+      "submit": "Confirmer la Réservation",
+      "submitting": "Réservation en cours...",
+      "confirmationNote": "Nous vous enverrons un email de confirmation avec les détails de votre réservation.",
+      "errors": {
+        "nameMin": "Le nom doit contenir au moins 2 caractères",
+        "emailInvalid": "Veuillez entrer une adresse email valide",
+        "phoneInvalid": "Veuillez entrer un numéro de téléphone valide",
+        "dateRequired": "Veuillez sélectionner une date",
+        "timeRequired": "Veuillez sélectionner une heure",
+        "guestsRequired": "Veuillez sélectionner le nombre de convives",
+        "failed": "Échec de la réservation. Veuillez réessayer."
+      }
+    },
+    "hours": {
+      "title": "Heures d'Ouverture",
+      "weekdays": "Lundi – Vendredi",
+      "weekends": "Samedi – Dimanche",
+      "note": "Sans réservation bienvenue ! Réservation recommandée pour les groupes de 6+."
+    },
+    "location": {
+      "title": "Nous Trouver",
+      "getDirections": "Obtenir l'Itinéraire"
+    },
+    "contact": {
+      "title": "Questions ?",
+      "description": "Appelez-nous directement pour assistance immédiate ou réservations de grands groupes."
+    },
+    "success": {
+      "title": "Réservation Confirmée !",
+      "message": "Merci pour votre réservation. Nous avons envoyé un email de confirmation avec tous les détails.",
+      "newReservation": "Nouvelle Réservation"
+    }
+  },
+  "contact": {
+    "subtitle": "Nous Contacter",
+    "title": "Contact & Emplacement",
+    "description": "Visitez-nous au cœur d'Anvers ou contactez-nous pour toute question. Nous serions ravis de vous entendre !",
+    "info": {
+      "address": {
+        "title": "Adresse",
+        "link": "Obtenir l'Itinéraire"
+      },
+      "phone": {
+        "title": "Téléphone",
+        "subtitle": "Appelez-nous pour commander ou réserver",
+        "link": "Appeler"
+      },
+      "hours": {
+        "title": "Heures d'Ouverture",
+        "content": "Lun–Dim : 11h00–22h00+",
+        "subtitle": "Horaires étendus le week-end"
+      },
+      "transport": {
+        "title": "Comment Venir",
+        "content": "Métro le plus proche : Groenplaats",
+        "subtitle": "Lignes de tram 3, 5, 9, 15",
+        "link": "Planifier le Trajet"
+      }
+    },
+    "followUs": "Suivez-Nous",
+    "orderOnline": {
+      "title": "Commander en Ligne",
+      "description": "Faites-vous livrer vos plats grecs préférés frais à domicile"
+    },
+    "reserve": {
+      "title": "Préférez Dîner Sur Place ?",
+      "description": "Réservez une table et découvrez notre hospitalité grecque chaleureuse",
+      "button": "Faire une Réservation"
+    }
+  },
+  "cart": {
+    "title": "Votre Commande",
+    "items": "articles",
+    "item": "article",
+    "empty": {
+      "title": "Votre panier est vide",
+      "description": "Ajoutez de délicieux plats grecs !",
+      "browseMenu": "Parcourir le Menu"
+    },
+    "clearAll": "Tout supprimer",
+    "subtotal": "Sous-total",
+    "orderTakeaway": "Commander sur Takeaway.com",
+    "orderUber": "Commander sur Uber Eats",
+    "completeOrder": "Finalisez votre commande sur la plateforme de livraison"
+  },
+  "footer": {
+    "description": "Souvlaki grec authentique et cuisine méditerranéenne au cœur d'Anvers. Découvrez le vrai goût de la Grèce.",
+    "quickLinks": "Liens Rapides",
+    "visitUs": "Nous Rendre Visite",
+    "hours": "Horaires",
+    "followUs": "Suivez-Nous",
+    "rights": "Tous droits réservés.",
+    "madeWith": "Fait avec"
+  },
+  "language": {
+    "select": "Langue",
+    "en": "Anglais",
+    "fr": "Français",
+    "nl": "Néerlandais"
+  }
+}
