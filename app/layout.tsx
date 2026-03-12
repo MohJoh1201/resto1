@@ -35,11 +35,5 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return (
-    <html className={`${playfair.variable} ${lato.variable}`}>
-      <body className="antialiased bg-warmwhite text-mediterranean font-body">
-        {children}
-      </body>
-    </html>
-  );
+  return children;
 }
